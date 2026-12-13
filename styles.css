@@ -1,0 +1,91 @@
+/* =========================================
+   Gigsy colour palette (Tiffany Blue & Purple)
+   ========================================= */
+:root {
+    --gigsy-tiffany: #81D8D0;
+    --gigsy-teal: #2AA7A1;
+    --gigsy-lavender: #E9D5FF;
+    --gigsy-purple: #7C3AED;
+    --gigsy-purple-dark: #6528D4;
+    /* hover/active shade of purple */
+    --gigsy-lilac: #F3E8FF;
+    --gigsy-cream: #F9F5EF;
+    --gigsy-white: #FFFFFF;
+    --gigsy-charcoal: #2B2B2B;
+
+    /* Point Bootstrap's own variables at the palette */
+    --bs-body-bg: var(--gigsy-cream);
+    --bs-body-color: var(--gigsy-charcoal);
+    --bs-emphasis-color: var(--gigsy-charcoal);
+    --bs-primary: var(--gigsy-purple);
+    --bs-primary-rgb: 124, 58, 237;
+    --bs-link-color: var(--gigsy-purple);
+    --bs-link-color-rgb: 124, 58, 237;
+    --bs-link-hover-color: var(--gigsy-purple-dark);
+    --bs-link-hover-color-rgb: 101, 40, 212;
+    --bs-tertiary-bg: var(--gigsy-white);
+    --bs-border-color: var(--gigsy-lavender);
+}
+
+/* ---------- Header ---------- */
+.navbar .gigsy-brand {
+    color: var(--gigsy-purple);
+    font-weight: 700;
+}
+
+.navbar .nav-link:hover {
+    color: var(--gigsy-teal);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+    background-color: var(--gigsy-lilac);
+}
+
+.hero-title {
+    color: var(--gigsy-purple);
+}
+
+/* ---------- Buttons ---------- */
+.btn-primary {
+    --bs-btn-bg: var(--gigsy-purple);
+    --bs-btn-border-color: var(--gigsy-purple);
+    --bs-btn-hover-bg: var(--gigsy-purple-dark);
+    --bs-btn-hover-border-color: var(--gigsy-purple-dark);
+    --bs-btn-active-bg: var(--gigsy-purple-dark);
+    --bs-btn-active-border-color: var(--gigsy-purple-dark);
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--gigsy-purple);
+    --bs-btn-border-color: var(--gigsy-purple);
+    --bs-btn-hover-bg: var(--gigsy-purple);
+    --bs-btn-hover-border-color: var(--gigsy-purple);
+    --bs-btn-active-bg: var(--gigsy-purple-dark);
+    --bs-btn-active-border-color: var(--gigsy-purple-dark);
+}
+
+/* ---------- How it works cards ---------- */
+.step-card {
+    background-color: var(--gigsy-white);
+    border: 1px solid var(--gigsy-lavender);
+    border-top: 4px solid var(--gigsy-tiffany);
+}
+
+.step-circle {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--gigsy-purple);
+    color: var(--gigsy-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
+
+/* ---------- Footer ---------- */
+footer a:hover {
+    color: var(--gigsy-teal) !important;
+}
