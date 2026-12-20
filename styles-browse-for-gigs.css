@@ -88,6 +88,8 @@
 /* ---------- Footer ---------- */
 footer a:hover {
     color: var(--gigsy-teal) !important;
+}
+
 .brand {
     color:#4BA3F0;
     margin-bottom: 30px;
@@ -95,7 +97,7 @@ footer a:hover {
 
 .headline {
     margin-bottom: 25px;
-}}
+}
 
 /* ---- Browse a Gig page ---- */
 /* ---- make the search bar longer ---- */
@@ -109,4 +111,94 @@ footer a:hover {
     flex: 1; /* makes all text boxes share equal width */
   min-width: 0; /* prevents input boxes from overflowing on small screens */
   padding: 8px;
+}
+
+/* ---- Filters panel (left column) ---- */
+.filter-card,
+.task-card {
+  border: 1px solid #ccc;
+}
+
+.filter-label {
+  font-size: 0.75rem;
+  color: #6c757d;
+  letter-spacing: 0.05em;
+  margin: 1rem 0 0.5rem;
+}
+
+/* ---- Results (middle column) ---- */
+.filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 50rem; /* pill shape */
+  background-color: var(--gigsy-lilac);
+  border: 1px solid var(--gigsy-purple);
+  color: var(--gigsy-purple);
+  font-size: 0.85rem;
+}
+
+.filter-chip .btn-close {
+  font-size: 0.55rem;
+}
+
+.urgent-badge {
+  background-color: #fde2d8;
+  color: #c2410c;
+  border: 1px solid #c2410c;
+}
+
+/* ---- Map placeholder (right column) ---- */
+.map-box {
+  position: relative; /* lets the pins be placed inside it with top/left */
+  height: 100%;
+  min-height: 550px;
+  background-color: #e9ecef;
+  border: 1px solid #ccc;
+}
+
+.map-radius {
+  position: absolute;
+  top: 35%;
+  left: 10%;
+  width: 80%;
+  aspect-ratio: 1; /* keeps it a perfect circle */
+  border: 2px dashed var(--gigsy-purple);
+  border-radius: 50%;
+}
+
+.map-you {
+  position: absolute;
+  top: 58%;
+  left: 49%;
+  width: 12px;
+  height: 12px;
+  background-color: red;
+  border-radius: 50%;
+}
+
+.map-you-label {
+  position: absolute;
+  top: 78%;
+  left: 50%;
+  transform: translateX(-50%); /* centres the label */
+  font-size: 0.8rem;
+  color: #6c757d;
+}
+
+.map-pin {
+  position: absolute;
+  padding: 0.2rem 0.7rem;
+  border-radius: 50rem;
+  background-color: var(--gigsy-purple);
+  color: var(--gigsy-white);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.map-zoom {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
 }
