@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Bootstrap Icons (for the "B" logo) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Font Awesome stylesheet (icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Bootstrap CSS file import -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Shared Gigsy colours -->
+    <link href="styles-bid-gig.css" rel="stylesheet">
+    <title>Gigsy - Bid A Gig</title>
+
+    <!-- Bootstrap JS: needed for the pop-up (modal), the toast and the mobile nav menu -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <!-- Javascript for this page only -->
+    <script src="bid-a-gig.js" defer></script>
+
+</head>
+
+<body>
+    <!-- Nav bar (same as Post a Gig) -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+            <a href="#"
+                class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
+                <i class="bi bi-bootstrap-fill fs-2 me-2"></i>
+                <span class="fs-4">Gigsy</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a href="#" class="nav-link">Browse
+                            Tasks</a>
+                    </li>
+                    <li class="nav-item"><a href="#" class="nav-link">Become A Gigster</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">FAQs</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">Sign-up</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <!-- Back link to the list of gigs -->
+        <a href="#" class="d-inline-block mt-4 px-3 text-decoration-none">
+            <i class="bi bi-arrow-left"></i> Back to Browse Tasks
+        </a>
+
+        <!-- Gig title + quick facts -->
+        <div class="px-3">
+            <span class="badge gigsy-badge mt-3">Cleaning</span>
+            <span class="badge bg-success-subtle text-success-emphasis mt-3">Open for offers</span>
+            <h1 class="mt-2 mb-2">Bid a Gig: Deep clean 3-room HDB flat</h1>
+            <p class="text-body-secondary mb-0">
+                Posted by <strong>Aisha T.</strong> · 2 hours ago · 3 offers so far
+            </p>
+        </div>
+
+        <div class="row g-4 mt-1 px-3">
+
+            <!-- ===== Left column: gig details ===== -->
+            <div class="col-lg-8">
+
+                <!-- Where -->
+                <h2 class="mt-4 mb-2">Where should it be done?</h2>
+                <p class="mb-2"><i class="bi bi-geo-alt-fill gigsy-icon me-1"></i> In person · Punggol (520881)</p>
+                <div class="map-preview">
+                    <span class="text-muted">Map preview</span>
+                </div>
+
+                <!-- What -->
+                <h2 class="mt-5 mb-2">Gig description</h2>
+                <div class="detail-card p-4">
+                    <p>
+                        Looking for someone to deep clean my 3-room HDB flat before family visits for the holidays.
+                        The flat is about 70 sqm, with 2 bedrooms, 1 living room, 1 kitchen and 2 bathrooms.
+                    </p>
+                    <p class="mb-2 fw-semibold">What's included:</p>
+                    <ul class="mb-0">
+                        <li>Kitchen: degrease stove, hood and cabinets</li>
+                        <li>Bathrooms: scrub tiles, toilets and remove water stains</li>
+                        <li>Mop and vacuum all floors, wipe windows and grilles</li>
+                        <li>Please bring your own cleaning equipment</li>
+                    </ul>
+                </div>
+
+                <!-- When -->
+                <h2 class="mt-5 mb-2">When should the gig be completed?</h2>
+                <div class="detail-card p-4 d-flex flex-wrap gap-4">
+                    <div>
+                        <div class="text-body-secondary small">Date</div>
+                        <div class="fw-semibold"><i class="bi bi-calendar-event gigsy-icon me-1"></i> Saturday, 09/01/2027</div>
+                    </div>
+                    <div>
+                        <div class="text-body-secondary small">Time</div>
+                        <div class="fw-semibold"><i class="bi bi-clock gigsy-icon me-1"></i> Morning (9am – 12pm)</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== Right column: budget + bid button ===== -->
+            <div class="col-lg-4">
+                <div class="detail-card bid-summary p-4 mt-lg-4">
+                    <div class="text-body-secondary small">Budget</div>
+                    <div class="budget-amount">$180</div>
+                    <p class="text-body-secondary small mb-3">Paid when the gig is done</p>
+
+
+                    <!-- Contact details of the poster -->
+                    <div class="contact-details mb-3">
+                        <div class="text-body-secondary small mb-2">Contact details</div>
+                        <p class="mb-1">
+                            <i class="bi bi-telephone-fill gigsy-icon me-1"></i>
+                            <a href="tel:+6591234567" class="text-decoration-none">+65 9123 4567</a>
+                        </p>
+                        <p class="mb-0">
+                            <i class="bi bi-envelope-fill gigsy-icon me-1"></i>
+                            <a href="mailto:aisha.t@example.com" class="text-decoration-none">aisha.t@example.com</a>
+                        </p>
+                    </div>
+
+
+                    <!-- Opens the "Make an offer" pop-up -->
+                    <button type="button" class="btn btn-primary rounded-pill w-100 py-2" data-bs-toggle="modal"
+                        data-bs-target="#offerModal">
+                        Bid for this gig
+                    </button>
+
+                    <hr>
+
+                    <!-- About the poster -->
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="poster-avatar">AT</div>
+                        <div>
+                            <div class="fw-semibold">Aisha T.</div>
+                           
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ===== "Make an offer" pop-up (Bootstrap modal) ===== -->
+    <div class="modal fade" id="offerModal" tabindex="-1" aria-labelledby="offerModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <form class="modal-content offer-modal p-2" id="offer-form" novalidate>
+
+                <div class="modal-header border-0 pb-0">
+                    <div>
+                        <h2 class="modal-title fs-3" id="offerModalLabel">Make an offer</h2>
+                        <p class="text-body-secondary mb-0">Deep clean 3-room HDB flat · Budget $180</p>
+                    </div>
+                    <button type="button" class="btn-close align-self-start" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <!-- Offer amount -->
+                    <label for="offer-amount" class="form-label fw-semibold">Your offer (SGD)</label>
+                    <div class="input-group mb-3">
+                        <span class="input-group-text">$</span>
+                        <input type="number" class="form-control" id="offer-amount" min="1" step="1" value="170"
+                            required>
+                        <div class="invalid-feedback">Please enter an offer of at least $1.</div>
+                    </div>
+
+                    <!-- Money breakdown (filled in by bid-a-gig.js) -->
+                    <div class="fee-breakdown p-3 mb-3">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span>Your offer</span>
+                            <span id="breakdown-offer">$170.00</span>
+                        </div>
+                        <div class="d-flex justify-content-between text-body-secondary">
+                            <span>Gigsy service fee (10%)</span>
+                            <span id="breakdown-fee">– $17.00</span>
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-between fw-semibold">
+                            <span>You'll receive</span>
+                            <span id="breakdown-receive">$153.00</span>
+                        </div>
+                    </div>
+
+                    <!-- Pitch -->
+                    <label for="offer-pitch" class="form-label fw-semibold">Why are you a good fit?</label>
+                    <textarea class="form-control mb-3" id="offer-pitch" rows="4" required
+                        placeholder="e.g. I've done 20+ HDB deep cleans, I bring my own equipment..."></textarea>
+                    <div class="invalid-feedback mt-n2 mb-3">Tell the poster a little about yourself.</div>
+
+                    <!-- Availability -->
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="offer-available" checked required>
+                        <label class="form-check-label" for="offer-available">
+                            I'm available on Sat, 9 Jan (morning)
+                        </label>
+                        <div class="invalid-feedback">You need to be available on this date to bid.</div>
+                    </div>
+                </div>
+
+                <div class="modal-footer border-0 d-flex gap-3">
+                    <button type="button" class="btn btn-outline-primary rounded-pill flex-fill py-2"
+                        data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-primary rounded-pill flex-fill py-2">Submit offer</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ===== Success toast (shown after "Submit offer") ===== -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="offer-toast" class="toast gigsy-toast" role="status" aria-live="polite" aria-atomic="true">
+            <div class="toast-header">
+                <i class="bi bi-check-circle-fill gigsy-icon me-2"></i>
+                <strong class="me-auto">Offer sent!</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+            <div class="toast-body" id="offer-toast-body">
+                Your offer has been sent to the poster.
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer (same as Post a Gig) -->
+    <div class="container">
+        <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+            <div class="col-md-4 d-flex align-items-center"> <a href="/"
+                    class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1" aria-label="Bootstrap">
+                    <i class="bi bi-bootstrap-fill fs-4"></i>
+                </a> <span class="mb-3 mb-md-0 text-body-secondary">© 2026 Gigsy</span> </div>
+            <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+                <li class="ms-3"><a class="text-body-secondary" href="#" aria-label="Instagram"><i
+                            class="bi bi-instagram fs-4"></i></a></li>
+                <li class="ms-3"><a class="text-body-secondary" href="#" aria-label="Facebook"><i
+                            class="bi bi-facebook fs-4"></i></a></li>
+            </ul>
+        </footer>
+    </div>
+
+</body>
+
+</html>
