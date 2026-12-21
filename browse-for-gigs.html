@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Bootstrap Icons (for the "B" logo) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Font Awesome stylesheet (icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- 2. Bootstrap CSS file import -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="styles-browse-for-gigs.css" rel="stylesheet">
+    <title>Gigsy - Browse For Gigs</title>
+
+    <!-- Bootstrap JS (needed for the sort dropdown and navbar toggle) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+
+    <!--Javascript for Gigsy-->
+    <script src="gigsy.js" defer></script>
+
+</head>
+
+<body>
+    <!-- Nav bar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+            <a href="#"
+                class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
+                <i class="bi bi-bootstrap-fill fs-2 me-2"></i>
+                <span class="fs-4">Gigsy</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a href="#" class="nav-link">Browse
+                            Tasks</a>
+                    </li>
+                    <li class="nav-item"><a href="#" class="nav-link">Become A Gigster</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">FAQs</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">Sign-up</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Container for Browse for Gigs-->
+    <div class="container">
+        <h1 class="mt-4 mb-5 px-0">Browse for Gigs</h1>
+
+        <!--Section for keying in words to search for gigs in website-->
+        <!--Aliging the text boxes in a row-->
+
+        <div class="row-container">
+  <input type="text" class="search-text-box" placeholder="Search for gigs">
+  <input type="text" class="search-text-box" placeholder="Location">
+</div>
+
+        <!-- Three-column layout: filters | results | map -->
+        <div class="row g-4 mt-4">
+
+            <!-- LEFT: filters -->
+            <aside class="col-lg-3">
+                <div class="card filter-card">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h5 class="mb-0">Filters</h5>
+                            <a href="#" class="small">Clear all</a>
+                        </div>
+
+                        <p class="filter-label">LOCATION</p>
+                        <div class="form-check form-switch mb-2">
+                            <input class="form-check-input" type="checkbox" id="gps" checked>
+                            <label class="form-check-label" for="gps">Near me (GPS)</label>
+                        </div>
+
+                        <label for="distance" class="form-label small">Distance: within 5 km</label>
+                        <input type="range" class="form-range" id="distance" min="1" max="25" value="5">
+                        <div class="d-flex justify-content-between small text-body-secondary mb-3">
+                            <span>1 km</span><span>25 km</span>
+                        </div>
+
+                        <p class="small mb-1">Or choose areas</p>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="area-central">
+                            <label class="form-check-label" for="area-central">Central</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="area-east" checked>
+                            <label class="form-check-label" for="area-east">East</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="area-north">
+                            <label class="form-check-label" for="area-north">North</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="area-northeast">
+                            <label class="form-check-label" for="area-northeast">North-East</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="area-west">
+                            <label class="form-check-label" for="area-west">West</label>
+                        </div>
+
+                        <input type="text" class="form-control my-3" placeholder="Town / postal code">
+
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="remote">
+                            <label class="form-check-label" for="remote">Include remote tasks</label>
+                        </div>
+
+                        <p class="filter-label">PRICE (SGD)</p>
+                        <div class="input-group mb-3">
+                            <input type="number" class="form-control" placeholder="Min $50">
+                            <input type="number" class="form-control" placeholder="Max $500">
+                        </div>
+
+                        <p class="filter-label">CATEGORY</p>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="cat-cleaning" checked>
+                            <label class="form-check-label" for="cat-cleaning">Cleaning</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="cat-moving">
+                            <label class="form-check-label" for="cat-moving">Moving</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="cat-handyman">
+                            <label class="form-check-label" for="cat-handyman">Handyman</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="cat-delivery">
+                            <label class="form-check-label" for="cat-delivery">Delivery</label>
+                        </div>
+
+                        <button class="btn btn-primary w-100 mt-3">Apply filters</button>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- MIDDLE: results -->
+            <section class="col-lg-5">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="small">128 tasks · East · within 5 km</span>
+                    <div class="dropdown">
+                        <button class="btn btn-sm btn-outline-primary dropdown-toggle" type="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Sort: Highest pay first
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item active" href="#">Highest pay first</a></li>
+                            <li><a class="dropdown-item" href="#">Lowest pay first</a></li>
+                            <li><a class="dropdown-item" href="#">Nearest to me</a></li>
+                            <li><a class="dropdown-item" href="#">Newest</a></li>
+                            <li><a class="dropdown-item" href="#">Due soonest</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Active filter chips -->
+                <div class="d-flex flex-wrap gap-2 mb-3">
+                    <span class="filter-chip">East <button class="btn-close" aria-label="Remove East"></button></span>
+                    <span class="filter-chip">≤ 5 km <button class="btn-close" aria-label="Remove distance"></button></span>
+                    <span class="filter-chip">Cleaning <button class="btn-close" aria-label="Remove Cleaning"></button></span>
+                </div>
+
+                <!-- Task cards -->
+                <div class="card task-card mb-3">
+                    <div class="card-body d-flex justify-content-between">
+                        <div>
+                            <h6 class="mb-1">Move 2-bedroom flat to Pasir Ris</h6>
+                            <p class="small text-body-secondary mb-1">Pasir Ris · 3.8 km · Fri 20 Nov</p>
+                            <p class="small text-success mb-0">Open · 5 offers</p>
+                        </div>
+                        <div class="text-end">
+                            <div class="fs-5 fw-semibold">$350</div>
+                            <div class="small text-body-secondary">budget</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card task-card mb-3">
+                    <div class="card-body d-flex justify-content-between">
+                        <div>
+                            <h6 class="mb-1">Deep clean 3-room HDB flat</h6>
+                            <p class="small text-body-secondary mb-1">Tampines · 1.2 km · Sat 21 Nov</p>
+                            <p class="small text-success mb-0">Open · 3 offers</p>
+                        </div>
+                        <div class="text-end">
+                            <div class="fs-5 fw-semibold">$180</div>
+                            <div class="small text-body-secondary">budget</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card task-card mb-3">
+                    <div class="card-body d-flex justify-content-between">
+                        <div>
+                            <h6 class="mb-1">Assemble IKEA wardrobe + bed frame</h6>
+                            <p class="small text-body-secondary mb-1">Simei · 2.4 km · Sun 22 Nov</p>
+                            <p class="small text-success mb-0">Open · 1 offer</p>
+                        </div>
+                        <div class="text-end">
+                            <div class="fs-5 fw-semibold">$150</div>
+                            <div class="small text-body-secondary">budget</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card task-card mb-3">
+                    <div class="card-body d-flex justify-content-between">
+                        <div>
+                            <h6 class="mb-1">Fix leaking kitchen tap</h6>
+                            <p class="small text-body-secondary mb-1">Bedok · 4.1 km · Today</p>
+                            <p class="small text-success mb-0">Open · 0 offers</p>
+                        </div>
+                        <div class="text-end">
+                            <div class="fs-5 fw-semibold">$90</div>
+                            <div class="small text-body-secondary">budget</div>
+                            <span class="badge rounded-pill urgent-badge mt-2">Urgent</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card task-card mb-3">
+                    <div class="card-body d-flex justify-content-between">
+                        <div>
+                            <h6 class="mb-1">Walk my dog, 5 evenings</h6>
+                            <p class="small text-body-secondary mb-1">Tampines · 0.8 km · Flexible</p>
+                            <p class="small text-success mb-0">Open · 2 offers</p>
+                        </div>
+                        <div class="text-end">
+                            <div class="fs-5 fw-semibold">$60</div>
+                            <div class="small text-body-secondary">budget</div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn btn-outline-primary w-100 mt-2">Load more tasks</button>
+            </section>
+
+            <!-- RIGHT: map (placeholder until a real map is added) -->
+            <div class="col-lg-4">
+                <div class="map-box">
+                    <div class="form-check m-3">
+                        <input class="form-check-input" type="checkbox" id="moveMap" checked>
+                        <label class="form-check-label small" for="moveMap">Search as I move the map</label>
+                    </div>
+
+
+                    <div class="map-zoom btn-group">
+                        <button class="btn btn-light btn-sm" aria-label="Zoom in">+</button>
+                        <button class="btn btn-light btn-sm" aria-label="Zoom out">−</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div> <!-- end of Browse for Gigs container -->
+
+                <!-- Footer -->
+                <div class="container">
+                    <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+                        <div class="col-md-4 d-flex align-items-center"> <a href="/"
+                                class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1"
+                                aria-label="Bootstrap">
+                                <i class="bi bi-bootstrap-fill fs-4"></i>
+                            </a> <span class="mb-3 mb-md-0 text-body-secondary">© 2026 Gigsy</span> </div>
+                        <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+                            <li class="ms-3"><a class="text-body-secondary" href="#" aria-label="Instagram"><i
+                                        class="bi bi-instagram fs-4"></i></a></li>
+                            <li class="ms-3"><a class="text-body-secondary" href="#" aria-label="Facebook"><i
+                                        class="bi bi-facebook fs-4"></i></a></li>
+                        </ul>
+                    </footer>
+                </div>
+
+
+</body>
+</html>
