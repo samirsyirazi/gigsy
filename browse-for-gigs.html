@@ -28,7 +28,7 @@
 
 <body>
 
-        <!-- Nav bar -->
+    <!-- Nav bar -->
     <nav class="navbar navbar-expand-lg">
         <div class="container">
             <a href="index.html"
@@ -66,9 +66,9 @@
         <!--Aliging the text boxes in a row-->
 
         <div class="row-container">
-  <input type="text" class="search-text-box" placeholder="Search for gigs">
-  <input type="text" class="search-text-box" placeholder="Location">
-</div>
+            <input type="text" class="search-text-box" placeholder="Search for gigs">
+            <input type="text" class="search-text-box" placeholder="Location">
+        </div>
 
         <!-- Three-column layout: filters | results | map -->
         <div class="row g-4 mt-4">
@@ -174,8 +174,10 @@
                 <!-- Active filter chips -->
                 <div class="d-flex flex-wrap gap-2 mb-3">
                     <span class="filter-chip">East <button class="btn-close" aria-label="Remove East"></button></span>
-                    <span class="filter-chip">≤ 5 km <button class="btn-close" aria-label="Remove distance"></button></span>
-                    <span class="filter-chip">Cleaning <button class="btn-close" aria-label="Remove Cleaning"></button></span>
+                    <span class="filter-chip">≤ 5 km <button class="btn-close"
+                            aria-label="Remove distance"></button></span>
+                    <span class="filter-chip">Cleaning <button class="btn-close"
+                            aria-label="Remove Cleaning"></button></span>
                 </div>
 
                 <!-- Task cards -->
@@ -272,23 +274,29 @@
         </div>
     </div> <!-- end of Browse for Gigs container -->
 
-                <!-- Footer -->
-                <div class="container">
-                    <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
-                        <div class="col-md-4 d-flex align-items-center"> <a href="/"
-                                class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1"
-                                aria-label="Bootstrap">
-                                <i class="bi bi-bootstrap-fill fs-4"></i>
-                            </a> <span class="mb-3 mb-md-0 text-body-secondary">© 2026 Gigsy</span> </div>
-                        <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
-                            <li class="ms-3"><a class="text-body-secondary" href="#" aria-label="Instagram"><i
-                                        class="bi bi-instagram fs-4"></i></a></li>
-                            <li class="ms-3"><a class="text-body-secondary" href="#" aria-label="Facebook"><i
-                                        class="bi bi-facebook fs-4"></i></a></li>
-                        </ul>
-                    </footer>
-                </div>
+    <!-- Footer -->
+    <div class="container">
+        <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+
+            <!-- Left: icon + copyright together -->
+            <div class="col-md-4 d-flex align-items-center">
+                <a href="index.html" class="me-2 d-flex align-items-center text-decoration-none">
+                    <img src="assets/Brand-Icon.png" alt="Gigsy logo" height="32">
+                </a>
+                <span class="text-body-secondary">© 2026 Gigsy</span>
+            </div>
+
+            <!-- Right: social icons -->
+            <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+                <li class="ms-3"><a class="text-body-secondary" href="#" aria-label="Instagram"><i
+                            class="bi bi-instagram fs-4"></i></a></li>
+                <li class="ms-3"><a class="text-body-secondary" href="#" aria-label="Facebook"><i
+                            class="bi bi-facebook fs-4"></i></a></li>
+            </ul>
+        </footer>
+    </div>
 
 
 </body>
+
 </html>
