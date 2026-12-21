@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gigsy - My Gigs</title>
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Shared Gigsy theme, then My Gigs page styles -->
+    <link href="styles.css" rel="stylesheet">
+    <link href="my-gigs-styles.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+            <a href="home-page.html"
+                class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
+                <img src="images/gigsy-logo.png" alt="Gigsy" height="45">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <!-- <li class="nav-item"><a href="#" class="nav-link">Post a task</a></li> -->
+                    <li class="nav-item"><a href="#" class="nav-link">Browse tasks</a></li>
+                    <li class="nav-item"><a href="my-gigs.html" class="nav-link active" aria-current="page">My Gigs</a>
+                    </li>
+                </ul>
+
+                <div class="align-items-center d-flex gap-3 ms-lg-3">
+                    <a href="#" class="btn btn-primary rounded-0 fw-bold px-4 py-2">Post a task</a>
+                    <a class="text-body-secondary position-relative" href="#" aria-label="Notifications">
+                        <i class="bi bi-bell fs-4"></i>
+                        <span
+                            class="rounded-pill badge bg-danger position-absolute top-0 start-100 translate-middle">3</span>
+                    </a>
+                    <a href="profile-review.html" class="step-circle text-decoration-none"
+                        aria-label="Your Profile">SS</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-5">
+        <h1 class="gigsy-title fw-bold mb-3">My Gigs</h1>
+
+        <!-- Role switch: As Poster / As Gigster -->
+        <ul class="nav nav-pills role-switch mb-4" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link rounded-0 active" id="poster-tab" data-bs-toggle="pill"
+                    data-bs-target="#poster-pane" type="button" role="tab" aria-controls="poster-pane"
+                    aria-selected="true">As Poster</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link rounded-0" id="gigster-tab" data-bs-toggle="pill" data-bs-target="#gigster-pane"
+                    type="button" role="tab" aria-controls="gigster-pane" aria-selected="false">As Gigster</button>
+            </li>
+        </ul>
+
+        <div class="tab-content">
+
+            <!-- ==================== POSTER VIEW ==================== -->
+            <div class="tab-pane fade show active" id="poster-pane" role="tabpanel" aria-labelledby="poster-tab">
+                <div class="row g-4">
+
+                    <!-- Left column: status tabs + gig list -->
+                    <div class="col-lg-8">
+                        <ul class="nav nav-underline status-tabs mb-3" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="poster-all-tab" data-bs-toggle="tab"
+                                    data-bs-target="#poster-all" type="button" role="tab" aria-controls="poster-all"
+                                    aria-selected="true">All (4)</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="poster-open-tab" data-bs-toggle="tab"
+                                    data-bs-target="#poster-open" type="button" role="tab" aria-controls="poster-open"
+                                    aria-selected="false">Open (2)</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="poster-assigned-tab" data-bs-toggle="tab"
+                                    data-bs-target="#poster-assigned" type="button" role="tab"
+                                    aria-controls="poster-assigned" aria-selected="false">Assigned (1)</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="poster-completed-tab" data-bs-toggle="tab"
+                                    data-bs-target="#poster-completed" type="button" role="tab"
+                                    aria-controls="poster-completed" aria-selected="false">Completed (1)</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="poster-cancelled-tab" data-bs-toggle="tab"
+                                    data-bs-target="#poster-cancelled" type="button" role="tab"
+                                    aria-controls="poster-cancelled" aria-selected="false">Cancelled</button>
+                            </li>
+                        </ul>
+
+                        <div class="tab-content">
+
+                            <!-- Poster: All -->
+                            <div class="tab-pane fade show active" id="poster-all" role="tabpanel"
+                                aria-labelledby="poster-all-tab">
+                                <div class="d-flex flex-column gap-3">
+
+                                    <div
+                                        class="bg-white border p-4 d-flex flex-column flex-md-row justify-content-between gap-3">
+                                        <div>
+                                            <h2 class="fs-5 mb-1">Deep clean 3-room HDB flat</h2>
+                                            <p class="small text-body-secondary mb-1">Sat 26 Dec · Tampines · $180</p>
+                                            <p class="small text-body-secondary mb-0">3 new offers</p>
+                                        </div>
+                                        <div class="d-flex flex-md-column align-items-center align-items-md-end gap-2">
+                                            <span class="badge rounded-pill status-open">Open</span>
+                                            <a href="#" class="btn btn-primary rounded-0 gig-action">View offers</a>
+                                        </div>
+                                    </div>
+
+                                    <div
+                                        class="bg-white border p-4 d-flex flex-column flex-md-row justify-content-between gap-3">
+                                        <div>
+                                            <h2 class="fs-5 mb-1">Assemble IKEA wardrobe + bed frame</h2>
+                                            <p class="small text-body-secondary mb-1">Sun 27 Dec · Simei · $150</p>
+                                            <p class="small text-body-secondary mb-0">1 offer</p>
+                                        </div>
+                                        <div class="d-flex flex-md-column align-items-center align-items-md-end gap-2">
+                                            <span class="badge rounded-pill status-open">Open</span>
+                                            <a href="#" class="btn btn-primary rounded-0 gig-action">View offers</a>
+                                        </div>
+                                    </div>
+
+                                    <div
+                                        class="bg-white border p-4 d-flex flex-column flex-md-row justify-content-between gap-3">
+                                        <div>
+                                            <h2 class="fs-5 mb-1">Move 2-bedroom flat</h2>
+                                            <p class="small text-body-secondary mb-1">Tue 22 Dec · Pasir Ris · $350</p>
+                                            <p class="small text-body-secondary mb-0">Ryan L. · paid &amp; held</p>
+                                        </div>
+                                        <div class="d-flex flex-md-column align-items-center align-items-md-end gap-2">
+                                            <span class="badge rounded-pill status-assigned">Assigned</span>
+                                            <button type="button" class="btn btn-primary rounded-0 gig-action">Mark
+                                                complete</button>
+                                        </div>
+                                    </div>
+
+                                    <div
+                                        class="bg-white border p-4 d-flex flex-column flex-md-row justify-content-between gap-3">
+                                        <div>
+                                            <h2 class="fs-5 mb-1">Fix leaking kitchen tap</h2>
+                                            <p class="small text-body-secondary mb-1">Done 15 Dec · Bedok · $90</p>
+                                            <p class="small text-body-secondary mb-0">Payment released</p>
+                                        </div>
+                                        <div class="d-flex flex-md-column align-items-center align-items-md-end gap-2">
+                                            <span class="badge rounded-pill status-completed">Completed</span>
+                                            <a href="profile-review.html"
+                                                class="btn btn-outline-primary rounded-0 gig-action">Leave review</a>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!-- Poster: Open -->
+                            <div class="tab-pane fade" id="poster-open" role="tabpanel"
+                                aria-labelledby="poster-open-tab">
+                                <div class="d-flex flex-column gap-3">
+
+                                    <div
+                                        class="bg-white border p-4 d-flex flex-column flex-md-row justify-content-between gap-3">
+                                        <div>
+                                            <h2 class="fs-5 mb-1">Deep clean 3-room HDB flat</h2>
+                                            <p class="small text-body-secondary mb-1">Sat 26 Dec · Tampines · $180</p>
+                                            <p class="small text-body-secondary mb-0">3 new offers</p>
+                                        </div>
+                                        <div class="d-flex flex-md-column align-items-center align-items-md-end gap-2">
+                                            <span class="badge rounded-pill status-open">Open</span>
+                                            <a href="#" class="btn btn-primary rounded-0 gig-action">View offers</a>
+                                        </div>
+                                    </div>
+
+                                    <div
+                                        class="bg-white border p-4 d-flex flex-column flex-md-row justify-content-between gap-3">
+                                        <div>
+                                            <h2 class="fs-5 mb-1">Assemble IKEA wardrobe + bed frame</h2>
+                                            <p class="small text-body-secondary mb-1">Sun 27 Dec · Simei · $150</p>
+                                            <p class="small text-body-secondary mb-0">1 offer</p>
+                                        </div>
+                                        <div class="d-flex flex-md-column align-items-center align-items-md-end gap-2">
+                                            <span class="badge rounded-pill status-open">Open</span>
+                                            <a href="#" class="btn btn-primary rounded-0 gig-action">View offers</a>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!-- Poster: Assigned -->
+                            <div class="tab-pane fade" id="poster-assigned" role="tabpanel"
+                                aria-labelledby="poster-assigned-tab">
+                                <div class="d-flex flex-column gap-3">
+
+                                    <div
+                                        class="bg-white border p-4 d-flex flex-column flex-md-row justify-content-between gap-3">
+                                        <div>
+                                            <h2 class="fs-5 mb-1">Move 2-bedroom flat</h2>
+                                            <p class="small text-body-secondary mb-1">Tue 22 Dec · Pasir Ris · $350</p>
+                                            <p class="small text-body-secondary mb-0">Ryan L. · paid &amp; held</p>
+                                        </div>
+                                        <div class="d-flex flex-md-column align-items-center align-items-md-end gap-2">
+                                            <span class="badge rounded-pill status-assigned">Assigned</span>
+                                            <button type="button" class="btn btn-primary rounded-0 gig-action">Mark
+                                                complete</button>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!-- Poster: Completed -->
+                            <div class="tab-pane fade" id="poster-completed" role="tabpanel"
+                                aria-labelledby="poster-completed-tab">
+                                <div class="d-flex flex-column gap-3">
+
+                                    <div
+                                        class="bg-white border p-4 d-flex flex-column flex-md-row justify-content-between gap-3">
+                                        <div>
+                                            <h2 class="fs-5 mb-1">Fix leaking kitchen tap</h2>
+                                            <p class="small text-body-secondary mb-1">Done 15 Dec · Bedok · $90</p>
+                                            <p class="small text-body-secondary mb-0">Payment released</p>
+                                        </div>
+                                        <div class="d-flex flex-md-column align-items-center align-items-md-end gap-2">
+                                            <span class="badge rounded-pill status-completed">Completed</span>
+                                            <a href="profile-review.html"
+                                                class="btn btn-outline-primary rounded-0 gig-action">Leave review</a>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!-- Poster: Cancelled (empty state) -->
+                            <div class="tab-pane fade" id="poster-cancelled" role="tabpanel"
+                                aria-labelledby="poster-cancelled-tab">
+                                <p class="bg-white border p-4 text-body-secondary text-center mb-0">No cancelled gigs.
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Right column: poster wallet -->
+                    <div class="col-lg-4">
+                        <div class="step-card p-4">
+                            <h2 class="fs-5 mb-3">Wallet</h2>
+                            <p class="small text-body-secondary mb-1">Balance</p>
+                            <p class="fs-2 fw-bold mb-2">$500.00</p>
+                            <p class="small text-body-secondary mb-4">Held for active gigs: $350.00</p>
+                            <button type="button" class="btn btn-outline-primary rounded-0 w-100">Top up</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ==================== GIGSTER VIEW ==================== -->
+            <div class="tab-pane fade" id="gigster-pane" role="tabpanel" aria-labelledby="gigster-tab">
+                <div class="row g-4">
+
+                    <!-- Left column: status tabs + bid list -->
+                    <div class="col-lg-8">
+                        <ul class="nav nav-underline status-tabs mb-3" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="gigster-all-tab" data-bs-toggle="tab"
+                                    data-bs-target="#gigster-all" type="button" role="tab" aria-controls="gigster-all"
+                                    aria-selected="true">All (4)</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="gigster-pending-tab" data-bs-toggle="tab"
+                                    data-bs-target="#gigster-pending" type="button" role="tab"
+                                    aria-controls="gigster-pending" aria-selected="false">Pending (1)</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="gigster-chosen-tab" data-bs-toggle="tab"
+                                    data-bs-target="#gigster-chosen" type="button" role="tab"
+                                    aria-controls="gigster-chosen" aria-selected="false">Chosen (1)</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="gigster-assigned-tab" data-bs-toggle="tab"
+                                    data-bs-target="#gigster-assigned" type="button" role="tab"
+                                    aria-controls="gigster-assigned" aria-selected="false">Assigned (1)</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="gigster-completed-tab" data-bs-toggle="tab"
+                                    data-bs-target="#gigster-completed" type="button" role="tab"
+                                    aria-controls="gigster-completed" aria-selected="false">Completed (1)</button>
+                            </li>
+                        </ul>
+
+                        <div class="tab-content">
+
+                            <!-- Gigster: All -->
+                            <div class="tab-pane fade show active" id="gigster-all" role="tabpanel"
+                                aria-labelledby="gigster-all-tab">
+                                <div class="d-flex flex-column gap-3">
+
+                                    <div
+                                        class="bg-white border p-4 d-flex flex-column flex-md-row justify-content-between gap-3">
+                                        <div>
+                                            <h2 class="fs-5 mb-1">Dog walking, 5 evenings</h2>
+                                            <p class="small text-body-secondary mb-1">Mon 28 Dec · Tampines</p>
+                                            <p class="small text-body-secondary mb-0">Posted $60 · <strong>Your bid
+                                                    $55</strong></p>
+                                        </div>
+                                        <div class="d-flex flex-md-column align-items-center align-items-md-end gap-2">
+                                            <span class="badge rounded-pill status-pending">Pending</span>
+                                            <button type="button"
+                                                class="btn btn-outline-primary rounded-0 gig-action">Withdraw
+                                                bid</button>
+                                        </div>
+                                    </div>
+
+                                    <div
+                                        class="bg-white border p-4 d-flex flex-column flex-md-row justify-content-between gap-3">
+                                        <div>
+                                            <h2 class="fs-5 mb-1">Paint bedroom wall</h2>
+                                            <p class="small text-body-secondary mb-1">Wed 30 Dec · Bedok</p>
+                                            <p class="small text-body-secondary mb-0">Posted $200 · <strong>Your bid
+                                                    $170</strong> · You were chosen!</p>
+                                        </div>
+                                        <div class="d-flex flex-md-column align-items-center align-items-md-end gap-2">
+                                            <span class="badge rounded-pill status-chosen">Chosen</span>
+                                            <button type="button" class="btn btn-primary rounded-0 gig-action">Accept
+                                                gig</button>
+                                        </div>
+                                    </div>
+
+                                    <div
+                                        class="bg-white border p-4 d-flex flex-column flex-md-row justify-content-between gap-3">
+                                        <div>
+                                            <h2 class="fs-5 mb-1">Weekly maths tutoring</h2>
+                                            <p class="small text-body-secondary mb-1">Thu 24 Dec · Simei</p>
+                                            <p class="small text-body-secondary mb-0">Posted $120 · <strong>Your bid
+                                                    $110</strong> · paid &amp; held</p>
+                                        </div>
+                                        <div class="d-flex flex-md-column align-items-center align-items-md-end gap-2">
+                                            <span class="badge rounded-pill status-assigned">Assigned</span>
+                                            <a href="#" class="btn btn-outline-primary rounded-0 gig-action">View
+                                                details</a>
+                                        </div>
+                                    </div>
+
+                                    <div
+                                        class="bg-white border p-4 d-flex flex-column flex-md-row justify-content-between gap-3">
+                                        <div>
+                                            <h2 class="fs-5 mb-1">Garden clean-up</h2>
+                                            <p class="small text-body-secondary mb-1">Done 12 Dec · Pasir Ris</p>
+                                            <p class="small text-body-secondary mb-0">Posted $90 · <strong>Your bid
+                                                    $80</strong> · Payment released</p>
+                                        </div>
+                                        <div class="d-flex flex-md-column align-items-center align-items-md-end gap-2">
+                                            <span class="badge rounded-pill status-completed">Completed</span>
+                                            <a href="profile-review.html"
+                                                class="btn btn-outline-primary rounded-0 gig-action">View review</a>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!-- Gigster: Pending -->
+                            <div class="tab-pane fade" id="gigster-pending" role="tabpanel"
+                                aria-labelledby="gigster-pending-tab">
+                                <div class="d-flex flex-column gap-3">
+
+                                    <div
+                                        class="bg-white border p-4 d-flex flex-column flex-md-row justify-content-between gap-3">
+                                        <div>
+                                            <h2 class="fs-5 mb-1">Dog walking, 5 evenings</h2>
+                                            <p class="small text-body-secondary mb-1">Mon 28 Dec · Tampines</p>
+                                            <p class="small text-body-secondary mb-0">Posted $60 · <strong>Your bid
+                                                    $55</strong></p>
+                                        </div>
+                                        <div class="d-flex flex-md-column align-items-center align-items-md-end gap-2">
+                                            <span class="badge rounded-pill status-pending">Pending</span>
+                                            <button type="button"
+                                                class="btn btn-outline-primary rounded-0 gig-action">Withdraw
+                                                bid</button>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!-- Gigster: Chosen -->
+                            <div class="tab-pane fade" id="gigster-chosen" role="tabpanel"
+                                aria-labelledby="gigster-chosen-tab">
+                                <div class="d-flex flex-column gap-3">
+
+                                    <div
+                                        class="bg-white border p-4 d-flex flex-column flex-md-row justify-content-between gap-3">
+                                        <div>
+                                            <h2 class="fs-5 mb-1">Paint bedroom wall</h2>
+                                            <p class="small text-body-secondary mb-1">Wed 30 Dec · Bedok</p>
+                                            <p class="small text-body-secondary mb-0">Posted $200 · <strong>Your bid
+                                                    $170</strong> · You were chosen!</p>
+                                        </div>
+                                        <div class="d-flex flex-md-column align-items-center align-items-md-end gap-2">
+                                            <span class="badge rounded-pill status-chosen">Chosen</span>
+                                            <button type="button" class="btn btn-primary rounded-0 gig-action">Accept
+                                                gig</button>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!-- Gigster: Assigned -->
+                            <div class="tab-pane fade" id="gigster-assigned" role="tabpanel"
+                                aria-labelledby="gigster-assigned-tab">
+                                <div class="d-flex flex-column gap-3">
+
+                                    <div
+                                        class="bg-white border p-4 d-flex flex-column flex-md-row justify-content-between gap-3">
+                                        <div>
+                                            <h2 class="fs-5 mb-1">Weekly maths tutoring</h2>
+                                            <p class="small text-body-secondary mb-1">Thu 24 Dec · Simei</p>
+                                            <p class="small text-body-secondary mb-0">Posted $120 · <strong>Your bid
+                                                    $110</strong> · paid &amp; held</p>
+                                        </div>
+                                        <div class="d-flex flex-md-column align-items-center align-items-md-end gap-2">
+                                            <span class="badge rounded-pill status-assigned">Assigned</span>
+                                            <a href="#" class="btn btn-outline-primary rounded-0 gig-action">View
+                                                details</a>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!-- Gigster: Completed -->
+                            <div class="tab-pane fade" id="gigster-completed" role="tabpanel"
+                                aria-labelledby="gigster-completed-tab">
+                                <div class="d-flex flex-column gap-3">
+
+                                    <div
+                                        class="bg-white border p-4 d-flex flex-column flex-md-row justify-content-between gap-3">
+                                        <div>
+                                            <h2 class="fs-5 mb-1">Garden clean-up</h2>
+                                            <p class="small text-body-secondary mb-1">Done 12 Dec · Pasir Ris</p>
+                                            <p class="small text-body-secondary mb-0">Posted $90 · <strong>Your bid
+                                                    $80</strong> · Payment released</p>
+                                        </div>
+                                        <div class="d-flex flex-md-column align-items-center align-items-md-end gap-2">
+                                            <span class="badge rounded-pill status-completed">Completed</span>
+                                            <a href="profile-review.html"
+                                                class="btn btn-outline-primary rounded-0 gig-action">View review</a>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Right column: gigster wallet -->
+                    <div class="col-lg-4">
+                        <div class="step-card p-4">
+                            <h2 class="fs-5 mb-3">Wallet</h2>
+                            <p class="small text-body-secondary mb-1">Earned this month</p>
+                            <p class="fs-2 fw-bold mb-2">$80.00</p>
+                            <p class="small text-body-secondary mb-4">Pending release: $110.00</p>
+                            <button type="button" class="btn btn-outline-primary rounded-0 w-100">Withdraw to
+                                bank</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <div class="container">
+        <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+            <div class="col-md-4 d-flex align-items-center">
+                <a href="home-page.html" class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1"
+                    aria-label="Gigsy home">
+                    <i class="bi bi-bootstrap-fill fs-4"></i>
+                </a>
+                <span class="mb-3 mb-md-0 text-body-secondary">© 2026 Gigsy</span>
+            </div>
+            <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+                <li class="ms-3"><a class="text-body-secondary" href="#" aria-label="Instagram"><i
+                            class="bi bi-instagram fs-4"></i></a></li>
+                <li class="ms-3"><a class="text-body-secondary" href="#" aria-label="Facebook"><i
+                            class="bi bi-facebook fs-4"></i></a></li>
+            </ul>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
