@@ -17,16 +17,16 @@
         crossorigin="anonymous" referrerpolicy="no-referrer" />
 
     <!-- 2. Your custom CSS file -->
-    <link href="styles.css" rel="stylesheet">
-    <link href="styles-index.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+    <link href="css/styles-index.css" rel="stylesheet">
 </head>
 
 <body>
 
     <!-- Nav bar -->
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <nav class="navbar navbar-expand-lg">
         <div class="container">
-            <a href="#"
+            <a href="index.html"
                 class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
                 <i class="bi bi-bootstrap-fill fs-2 me-2"></i>
                 <span class="fs-4">Gigsy</span>
@@ -37,17 +37,22 @@
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a href="#" class="nav-link">Browse
-                            Tasks</a>
+                    <li class="nav-item"><a href="getting-started.html" class="nav-link">Getting Started</a></li>
+                    <li class="nav-item"><a href="browse-for-gigs.html" class="nav-link">Browse Tasks</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <!-- !!! Hidden when authenticated -->
+                    <li class="nav-item"><a href="signup-login.html" class="nav-link">Sign-up</a></li>
+                    <!-- !!! Hidden when not authenticated -->
+                    <li class="nav-item ms-lg-2">
+                        <a href="#" class="nav-link p-0" aria-label="My profile">
+                            <div class="avatar-initials avatar-sm">CM</div>
+                        </a>
                     </li>
-                    <li class="nav-item"><a href="#" class="nav-link">Become A Gigster</a></li>
-                    <li class="nav-item"><a href="#" class="nav-link">FAQs</a></li>
-                    <li class="nav-item"><a href="#" class="nav-link">About</a></li>
-                    <li class="nav-item"><a href="#" class="nav-link">Sign-up</a></li>
                 </ul>
             </div>
         </div>
     </nav>
+
     </div>
     <!-- Hero and other items -->
     <div class="container">

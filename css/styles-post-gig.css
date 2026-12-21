@@ -1,0 +1,12 @@
+/* ---------- Post a Gig: map preview ---------- */
+.map-preview {
+    position: relative;
+    /* lets the pin be placed inside this box */
+    height: 200px;
+    background-color: #ECEDEF;
+    border: 1px solid #ADB5BD;
+    display: flex;
+    /* these 3 lines centre the text */
+    align-items: center;
+    justify-content: center;
+}
