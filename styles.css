@@ -88,8 +88,10 @@
 /* ---------- Footer ---------- */
 footer a:hover {
     color: var(--gigsy-teal) !important;
+}
+
 .brand {
-    color:#4BA3F0;
+    color: var(--gigsy-purple-dark);
     margin-bottom: 30px;
 }
 
