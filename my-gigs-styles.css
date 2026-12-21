@@ -1,0 +1,55 @@
+/* ---------- Page title ---------- */
+.gigsy-title {
+    color: var(--gigsy-purple);
+}
+
+/* ---------- Role switch (As Poster / As Gigster) ---------- */
+
+.role-switch {
+    --bs-nav-pills-link-active-bg: var(--gigsy-purple);
+    --bs-nav-pills-link-active-color: var(--gigsy-white);
+}
+
+.role-switch .nav-link {
+    border: 1px solid var(--gigsy-purple);
+}
+
+/* ---------- Status tabs (All / Open / Assigned ...) ---------- */
+.status-tabs {
+    --bs-nav-link-color: var(--gigsy-charcoal);
+    --bs-nav-link-hover-color: var(--gigsy-teal);
+    --bs-nav-underline-link-active-color: var(--gigsy-purple);
+    border-bottom: 1px solid var(--gigsy-lavender);
+}
+
+/* ---------- Status badges ---------- */
+.status-open {
+    background-color: var(--gigsy-tiffany);
+    color: var(--gigsy-charcoal);
+}
+
+.status-pending {
+    background-color: var(--gigsy-lilac);
+    color: var(--gigsy-purple);
+}
+
+.status-chosen {
+    background-color: var(--gigsy-teal);
+    color: var(--gigsy-white);
+}
+
+.status-assigned {
+    background-color: var(--gigsy-lavender);
+    color: var(--gigsy-purple-dark);
+}
+
+.status-completed {
+    background-color: var(--bs-secondary-bg);
+    color: var(--bs-secondary-color);
+}
+
+/* ---------- Gig card action buttons ---------- */
+/* Same width for every action button, so short labels match "Mark complete" */
+.gig-action {
+    min-width: 150px;
+}
